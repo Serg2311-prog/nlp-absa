@@ -1,0 +1,31 @@
+{
+  "profile": "standard",
+  "audit_ok": true,
+  "sha256_match": true,
+  "splits": {"train": 32996, "val": 7072, "test": 7071},
+  "general_policy": {
+    "detection_in_core": true,
+    "sentiment_3class_in_core": false,
+    "sentiment_binary_extended_only": true,
+    "main_sentiment_aspects": ["food", "interior", "service"]
+  },
+  "isolation": {
+    "standard_root": "artifacts/runs/standard",
+    "legacy_smoke_metrics_preserved": 256
+  },
+  "resource_benchmark": {
+    "n_5000_and_10000_completed": true,
+    "hybrid_ram_available_floor_gb_at_10k": 1.93,
+    "char_max_features_adjusted": 60000,
+    "peak_process_rss_gb_observed": 0.75,
+    "fasttext_10k_5epochs_sec": 102.4
+  },
+  "forecast": {
+    "microbenchmark_extrapolation_hours": 0.6,
+    "operational_estimate_hours": "3-6",
+    "rationale": "Microbenchmark undercounts multiclass LogReg/SAGA cost, repeated lemma variants, and mem-guard retries. Operational range uses smoke sparse wall-time scaling plus bench FT/char costs.",
+    "memory_risk": "Hybrid TF-IDF near reserve at 10k; mem-guard may skip/reduce features on full data."
+  },
+  "core_matrix": "configs/CORE_MATRIX.md",
+  "command": "python scripts/run_experiments.py --profile standard --resume"
+}

@@ -1,0 +1,14 @@
+{
+  "profile": "standard",
+  "random_state": 42,
+  "train_ratio": 0.7,
+  "val_ratio": 0.15,
+  "test_ratio": 0.15,
+  "n_train": 32996,
+  "n_val": 7072,
+  "n_test": 7071,
+  "n_unique_train": 32995,
+  "n_unique_val": 7071,
+  "n_unique_test": 7071,
+  "n_rows": 47139
+}

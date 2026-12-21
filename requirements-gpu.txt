@@ -1,0 +1,11 @@
+# NLP-ABSA — отдельное GPU-окружение только для извлечения контекстных эмбеддингов
+# (scripts/extract_gpu_embeddings.py). Классификаторы обучаются в CPU-окружении (requirements.txt).
+# Версии соответствуют окружению, в котором получены опубликованные эмбеддинги (Python 3.12.10).
+# PyTorch с поддержкой CUDA устанавливается из индекса PyTorch для вашей версии CUDA,
+# например: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cu132
+torch==2.15.0
+transformers==5.27.1
+numpy
+pandas
+pyarrow
+psutil

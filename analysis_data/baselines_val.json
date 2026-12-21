@@ -1,0 +1,926 @@
+[
+  {
+    "experiment_id": "223a69c84ea1",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "general",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.9307126696832579,
+      "balanced_accuracy": 0.5,
+      "precision_pos": 0.0,
+      "recall_pos": 0.0,
+      "f1_pos": 0.0,
+      "precision_neg": 0.9307126696832579,
+      "recall_neg": 1.0,
+      "f1_neg": 0.9641130804159953,
+      "macro_f1": 0.48205654020799765,
+      "weighted_f1": 0.8973122589505205,
+      "confusion_matrix": [
+        [
+          6582,
+          0
+        ],
+        [
+          490,
+          0
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.0,
+    "n_train": 32996,
+    "n_eval": 7072
+  },
+  {
+    "experiment_id": "b2904fdb4164",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "general",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.2730486425339366,
+      "balanced_accuracy": 0.5102986499978296,
+      "precision_pos": 0.07102010699133002,
+      "recall_pos": 0.7857142857142857,
+      "f1_pos": 0.1302656064963627,
+      "precision_neg": 0.9364021804966687,
+      "recall_neg": 0.23488301428137345,
+      "f1_neg": 0.3755617636341552,
+      "macro_f1": 0.25291368506525896,
+      "weighted_f1": 0.3585658477691216,
+      "confusion_matrix": [
+        [
+          1546,
+          5036
+        ],
+        [
+          105,
+          385
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.1302656064963627,
+    "n_train": 32996,
+    "n_eval": 7072
+  },
+  {
+    "experiment_id": "43e1ff052e89",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "general",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.8707579185520362,
+      "balanced_accuracy": 0.5027353512052041,
+      "precision_pos": 0.07429718875502007,
+      "recall_pos": 0.07551020408163266,
+      "f1_pos": 0.07489878542510121,
+      "precision_neg": 0.9310921813203529,
+      "recall_neg": 0.9299604983287755,
+      "f1_neg": 0.930525995743387,
+      "macro_f1": 0.5027123905842441,
+      "weighted_f1": 0.8712418705940714,
+      "confusion_matrix": [
+        [
+          6121,
+          461
+        ],
+        [
+          453,
+          37
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.07489878542510121,
+    "n_train": 32996,
+    "n_eval": 7072
+  },
+  {
+    "experiment_id": "afd2948647fa",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "food",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6937371963710858,
+      "balanced_accuracy": 0.5,
+      "precision_pos": 0.6937371963710858,
+      "recall_pos": 1.0,
+      "f1_pos": 0.8191792656587473,
+      "precision_neg": 0.0,
+      "recall_neg": 0.0,
+      "f1_neg": 0.0,
+      "macro_f1": 0.40958963282937366,
+      "weighted_f1": 0.5682951270834242,
+      "confusion_matrix": [
+        [
+          0,
+          2093
+        ],
+        [
+          0,
+          4741
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.8191792656587473,
+    "n_train": 31888,
+    "n_eval": 6834
+  },
+  {
+    "experiment_id": "cf90b6dc3375",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "food",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6662276851038923,
+      "balanced_accuracy": 0.5459532397391774,
+      "precision_pos": 0.7173144876325088,
+      "recall_pos": 0.8563594178443367,
+      "f1_pos": 0.7806941640226901,
+      "precision_neg": 0.4199318568994889,
+      "recall_neg": 0.23554706163401815,
+      "f1_neg": 0.3018059381695745,
+      "macro_f1": 0.5412500510961323,
+      "weighted_f1": 0.6340285133480382,
+      "confusion_matrix": [
+        [
+          493,
+          1600
+        ],
+        [
+          681,
+          4060
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.7806941640226901,
+    "n_train": 31888,
+    "n_eval": 6834
+  },
+  {
+    "experiment_id": "d0ef28da1474",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "food",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.5782850453614281,
+      "balanced_accuracy": 0.501383414326015,
+      "precision_pos": 0.6945781871467448,
+      "recall_pos": 0.6998523518245096,
+      "f1_pos": 0.6972052952300903,
+      "precision_neg": 0.3082158483228002,
+      "recall_neg": 0.3029144768275203,
+      "f1_neg": 0.3055421686746988,
+      "macro_f1": 0.5013737319523945,
+      "weighted_f1": 0.5772534480131698,
+      "confusion_matrix": [
+        [
+          634,
+          1459
+        ],
+        [
+          1423,
+          3318
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.6972052952300903,
+    "n_train": 31888,
+    "n_eval": 6834
+  },
+  {
+    "experiment_id": "7b9a10d4bb30",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "interior",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6986321094312455,
+      "balanced_accuracy": 0.5,
+      "precision_pos": 0.6986321094312455,
+      "recall_pos": 1.0,
+      "f1_pos": 0.8225820123760278,
+      "precision_neg": 0.0,
+      "recall_neg": 0.0,
+      "f1_neg": 0.0,
+      "macro_f1": 0.4112910061880139,
+      "weighted_f1": 0.5746822064864632,
+      "confusion_matrix": [
+        [
+          0,
+          2093
+        ],
+        [
+          0,
+          4852
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.8225820123760278,
+    "n_train": 32403,
+    "n_eval": 6945
+  },
+  {
+    "experiment_id": "0560cf235e33",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "interior",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6319654427645789,
+      "balanced_accuracy": 0.558787260089278,
+      "precision_pos": 0.7336182336182336,
+      "recall_pos": 0.7429925803792251,
+      "f1_pos": 0.7382756502150317,
+      "precision_neg": 0.3860167405219104,
+      "recall_neg": 0.3745819397993311,
+      "f1_neg": 0.3802133850630456,
+      "macro_f1": 0.5592445176390386,
+      "weighted_f1": 0.6303671806739076,
+      "confusion_matrix": [
+        [
+          784,
+          1309
+        ],
+        [
+          1247,
+          3605
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.7382756502150317,
+    "n_train": 32403,
+    "n_eval": 6945
+  },
+  {
+    "experiment_id": "bd7ae98e7a03",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "interior",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.5830093592512599,
+      "balanced_accuracy": 0.5017438787242364,
+      "precision_pos": 0.6996733360555328,
+      "recall_pos": 0.7063066776586975,
+      "f1_pos": 0.702974358974359,
+      "precision_neg": 0.3038593063019052,
+      "recall_neg": 0.2971810797897754,
+      "f1_neg": 0.3004830917874396,
+      "macro_f1": 0.5017287253808993,
+      "weighted_f1": 0.5816764148098922,
+      "confusion_matrix": [
+        [
+          622,
+          1471
+        ],
+        [
+          1425,
+          3427
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.702974358974359,
+    "n_train": 32403,
+    "n_eval": 6945
+  },
+  {
+    "experiment_id": "6e11ecfb80de",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "service",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.7002291606989401,
+      "balanced_accuracy": 0.5,
+      "precision_pos": 0.7002291606989401,
+      "recall_pos": 1.0,
+      "f1_pos": 0.8236879791087525,
+      "precision_neg": 0.0,
+      "recall_neg": 0.0,
+      "f1_neg": 0.0,
+      "macro_f1": 0.41184398955437623,
+      "weighted_f1": 0.5767703422891279,
+      "confusion_matrix": [
+        [
+          0,
+          2093
+        ],
+        [
+          0,
+          4889
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.8236879791087525,
+    "n_train": 32574,
+    "n_eval": 6982
+  },
+  {
+    "experiment_id": "438f1b7ad40b",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "service",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6571183042108278,
+      "balanced_accuracy": 0.554331579116589,
+      "precision_pos": 0.7295308187672493,
+      "recall_pos": 0.8110042953569238,
+      "f1_pos": 0.768113134444014,
+      "precision_neg": 0.40271493212669685,
+      "recall_neg": 0.2976588628762542,
+      "f1_neg": 0.3423076923076923,
+      "macro_f1": 0.5552104133758531,
+      "weighted_f1": 0.6404690796758499,
+      "confusion_matrix": [
+        [
+          623,
+          1470
+        ],
+        [
+          924,
+          3965
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.768113134444014,
+    "n_train": 32574,
+    "n_eval": 6982
+  },
+  {
+    "experiment_id": "02ec4b13e714",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "service",
+    "task": "detection",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.584359782297336,
+      "balanced_accuracy": 0.502378214420332,
+      "precision_pos": 0.7016440024355591,
+      "recall_pos": 0.7070975659644099,
+      "f1_pos": 0.704360228198859,
+      "precision_neg": 0.3031630170316302,
+      "recall_neg": 0.2976588628762542,
+      "f1_neg": 0.3003857280617165,
+      "macro_f1": 0.5023729781302877,
+      "weighted_f1": 0.5832604532365216,
+      "confusion_matrix": [
+        [
+          623,
+          1470
+        ],
+        [
+          1432,
+          3457
+        ]
+      ],
+      "roc_auc": null
+    },
+    "primary_score": 0.704360228198859,
+    "n_train": 32574,
+    "n_eval": 6982
+  },
+  {
+    "experiment_id": "2b4a68b0a8b6",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "food",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.8150179287070238,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.2993608367228356,
+      "weighted_f1": 0.7319533472455411,
+      "per_class": {
+        "neg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8150179287070238,
+          "recall": 1.0,
+          "f1": 0.8980825101685067,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          643
+        ],
+        [
+          0,
+          0,
+          234
+        ],
+        [
+          0,
+          0,
+          3864
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.00      0.00      0.00       643\n         neu       0.00      0.00      0.00       234\n         pos       0.82      1.00      0.90      3864\n\n    accuracy                           0.82      4741\n   macro avg       0.27      0.33      0.30      4741\nweighted avg       0.66      0.82      0.73      4741\n"
+    },
+    "primary_score": 0.2993608367228356,
+    "n_train": 22125,
+    "n_eval": 4741
+  },
+  {
+    "experiment_id": "1ecb7ba3d369",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "food",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.7099767981438515,
+      "balanced_accuracy": 0.46042578093426706,
+      "macro_f1": 0.44467365163102884,
+      "weighted_f1": 0.7458320752219892,
+      "per_class": {
+        "neg": {
+          "precision": 0.4246575342465753,
+          "recall": 0.33748055987558323,
+          "f1": 0.37608318890814557,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.07289002557544758,
+          "recall": 0.24358974358974358,
+          "f1": 0.11220472440944881,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8967517401392111,
+          "recall": 0.8002070393374742,
+          "f1": 0.8457330415754923,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          217,
+          190,
+          236
+        ],
+        [
+          57,
+          57,
+          120
+        ],
+        [
+          237,
+          535,
+          3092
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.42      0.34      0.38       643\n         neu       0.07      0.24      0.11       234\n         pos       0.90      0.80      0.85      3864\n\n    accuracy                           0.71      4741\n   macro avg       0.46      0.46      0.44      4741\nweighted avg       0.79      0.71      0.75      4741\n"
+    },
+    "primary_score": 0.44467365163102884,
+    "n_train": 22125,
+    "n_eval": 4741
+  },
+  {
+    "experiment_id": "4dae6680a945",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "food",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6663151233916895,
+      "balanced_accuracy": 0.3284564184134811,
+      "macro_f1": 0.3281204997676166,
+      "weighted_f1": 0.6732840251225624,
+      "per_class": {
+        "neg": {
+          "precision": 0.12613981762917933,
+          "recall": 0.1290824261275272,
+          "f1": 0.12759415833973867,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.04854368932038835,
+          "recall": 0.0641025641025641,
+          "f1": 0.055248618784530384,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.811075781664017,
+          "recall": 0.792184265010352,
+          "f1": 0.8015187221785808,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          83,
+          40,
+          520
+        ],
+        [
+          26,
+          15,
+          193
+        ],
+        [
+          549,
+          254,
+          3061
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.13      0.13      0.13       643\n         neu       0.05      0.06      0.06       234\n         pos       0.81      0.79      0.80      3864\n\n    accuracy                           0.67      4741\n   macro avg       0.33      0.33      0.33      4741\nweighted avg       0.68      0.67      0.67      4741\n"
+    },
+    "primary_score": 0.3281204997676166,
+    "n_train": 22125,
+    "n_eval": 4741
+  },
+  {
+    "experiment_id": "9d57ca27d89a",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "interior",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.8398598516075845,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.30432022702662337,
+      "weighted_f1": 0.7667590221352989,
+      "per_class": {
+        "neg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8398598516075845,
+          "recall": 1.0,
+          "f1": 0.91296068107987,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          415
+        ],
+        [
+          0,
+          0,
+          362
+        ],
+        [
+          0,
+          0,
+          4075
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.00      0.00      0.00       415\n         neu       0.00      0.00      0.00       362\n         pos       0.84      1.00      0.91      4075\n\n    accuracy                           0.84      4852\n   macro avg       0.28      0.33      0.30      4852\nweighted avg       0.71      0.84      0.77      4852\n"
+    },
+    "primary_score": 0.30432022702662337,
+    "n_train": 22640,
+    "n_eval": 4852
+  },
+  {
+    "experiment_id": "e15fa7f25eb3",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "interior",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6960016488046167,
+      "balanced_accuracy": 0.44613572345171626,
+      "macro_f1": 0.4209888823638856,
+      "weighted_f1": 0.7341786116903541,
+      "per_class": {
+        "neg": {
+          "precision": 0.24858757062146894,
+          "recall": 0.3180722891566265,
+          "f1": 0.27906976744186046,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.10960591133004927,
+          "recall": 0.24585635359116023,
+          "f1": 0.151618398637138,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8994015388999715,
+          "recall": 0.7744785276073619,
+          "f1": 0.8322784810126582,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          132,
+          121,
+          162
+        ],
+        [
+          82,
+          89,
+          191
+        ],
+        [
+          317,
+          602,
+          3156
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.25      0.32      0.28       415\n         neu       0.11      0.25      0.15       362\n         pos       0.90      0.77      0.83      4075\n\n    accuracy                           0.70      4852\n   macro avg       0.42      0.45      0.42      4852\nweighted avg       0.78      0.70      0.73      4852\n"
+    },
+    "primary_score": 0.4209888823638856,
+    "n_train": 22640,
+    "n_eval": 4852
+  },
+  {
+    "experiment_id": "680663dc5824",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "interior",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.7236191261335532,
+      "balanced_accuracy": 0.3403703768740692,
+      "macro_f1": 0.3406609640366452,
+      "weighted_f1": 0.7229575592335524,
+      "per_class": {
+        "neg": {
+          "precision": 0.07710280373831775,
+          "recall": 0.07951807228915662,
+          "f1": 0.07829181494661921,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.10294117647058823,
+          "recall": 0.09668508287292818,
+          "f1": 0.09971509971509972,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8430460333006856,
+          "recall": 0.8449079754601228,
+          "f1": 0.8439759774482167,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          33,
+          34,
+          348
+        ],
+        [
+          34,
+          35,
+          293
+        ],
+        [
+          361,
+          271,
+          3443
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.08      0.08      0.08       415\n         neu       0.10      0.10      0.10       362\n         pos       0.84      0.84      0.84      4075\n\n    accuracy                           0.72      4852\n   macro avg       0.34      0.34      0.34      4852\nweighted avg       0.72      0.72      0.72      4852\n"
+    },
+    "primary_score": 0.3406609640366452,
+    "n_train": 22640,
+    "n_eval": 4852
+  },
+  {
+    "experiment_id": "c838b9c06bb1",
+    "stage": "baseline",
+    "kind": "majority",
+    "aspect": "service",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.7617099611372469,
+      "balanced_accuracy": 0.3333333333333333,
+      "macro_f1": 0.2882464491659894,
+      "weighted_f1": 0.6586805747765255,
+      "per_class": {
+        "neg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.7617099611372469,
+          "recall": 1.0,
+          "f1": 0.8647393474979682,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          930
+        ],
+        [
+          0,
+          0,
+          235
+        ],
+        [
+          0,
+          0,
+          3724
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.00      0.00      0.00       930\n         neu       0.00      0.00      0.00       235\n         pos       0.76      1.00      0.86      3724\n\n    accuracy                           0.76      4889\n   macro avg       0.25      0.33      0.29      4889\nweighted avg       0.58      0.76      0.66      4889\n"
+    },
+    "primary_score": 0.2882464491659894,
+    "n_train": 22811,
+    "n_eval": 4889
+  },
+  {
+    "experiment_id": "ebc9c302b08a",
+    "stage": "baseline",
+    "kind": "rule",
+    "aspect": "service",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.6854162405399877,
+      "balanced_accuracy": 0.4467822905631566,
+      "macro_f1": 0.4414952914044421,
+      "weighted_f1": 0.7123659152283637,
+      "per_class": {
+        "neg": {
+          "precision": 0.5374771480804388,
+          "recall": 0.3161290322580645,
+          "f1": 0.3981042654028436,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.06219512195121951,
+          "recall": 0.2170212765957447,
+          "f1": 0.0966824644549763,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.8534923339011925,
+          "recall": 0.8071965628356605,
+          "f1": 0.8296991443555065,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          294,
+          263,
+          373
+        ],
+        [
+          41,
+          51,
+          143
+        ],
+        [
+          212,
+          506,
+          3006
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.54      0.32      0.40       930\n         neu       0.06      0.22      0.10       235\n         pos       0.85      0.81      0.83      3724\n\n    accuracy                           0.69      4889\n   macro avg       0.48      0.45      0.44      4889\nweighted avg       0.76      0.69      0.71      4889\n"
+    },
+    "primary_score": 0.4414952914044421,
+    "n_train": 22811,
+    "n_eval": 4889
+  },
+  {
+    "experiment_id": "a410082a670e",
+    "stage": "baseline",
+    "kind": "dummy",
+    "aspect": "service",
+    "task": "sentiment",
+    "split": "val",
+    "status": "COMPLETED",
+    "metrics": {
+      "accuracy": 0.5991000204540806,
+      "balanced_accuracy": 0.3171910886475266,
+      "macro_f1": 0.31773882976323753,
+      "weighted_f1": 0.6045736439362593,
+      "per_class": {
+        "neg": {
+          "precision": 0.17329255861365953,
+          "recall": 0.1827956989247312,
+          "f1": 0.17791732077446362,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.026022304832713755,
+          "recall": 0.029787234042553193,
+          "f1": 0.027777777777777776,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.756251717504809,
+          "recall": 0.7389903329752954,
+          "f1": 0.7475213907374711,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          170,
+          51,
+          709
+        ],
+        [
+          50,
+          7,
+          178
+        ],
+        [
+          761,
+          211,
+          2752
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.17      0.18      0.18       930\n         neu       0.03      0.03      0.03       235\n         pos       0.76      0.74      0.75      3724\n\n    accuracy                           0.60      4889\n   macro avg       0.32      0.32      0.32      4889\nweighted avg       0.61      0.60      0.60      4889\n"
+    },
+    "primary_score": 0.31773882976323753,
+    "n_train": 22811,
+    "n_eval": 4889
+  }
+]

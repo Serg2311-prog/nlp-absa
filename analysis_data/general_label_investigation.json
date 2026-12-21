@@ -1,0 +1,49 @@
+{
+  "n": 47139,
+  "python_types": {
+    "int": 47139
+  },
+  "unique_string_values": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "n_unique_string": 6,
+  "n_dash_string": 0,
+  "n_numeric_parse_nan": 0,
+  "normalized_distribution": {
+    "0.0": 43940,
+    "1.0": 462,
+    "2.0": 166,
+    "3.0": 150,
+    "4.0": 257,
+    "5.0": 2164
+  },
+  "normalized_unique_sorted": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "has_scores_6_to_10": false,
+  "min_score": 0.0,
+  "max_score": 5.0,
+  "n_zero": 43940,
+  "n_missing_after_norm": 0,
+  "assignment_claim": "Итоговое задание: шкала 0–10 для всех аспектов, где 0=не упомянут, 1–4 негатив, 5 нейтраль, 6–10 позитив.",
+  "hf_card_summary": "HF dataset card: 47,139 reviews; fields review_id, general, food, interior, service, text; tagged with general sentiment and sentiments on food/interior/service. Card does not specify numeric scale bounds or that general is limited to 0–5.",
+  "interpretation": "В исходном JSONL для general наблюдаются только значения 0..5 (числа). Значений 6–10 нет. Это расхождение с описанием шкалы 0–10 в итоговом задании. Карточка HF не уточняет диапазон. Без внешнего подтверждения нельзя утверждать, что разметка ошибочна: возможно, для general использовалась усечённая шкала. Позитивный класс (6–10) для трёхклассовой тональности general отсутствует.",
+  "policy": {
+    "create_artificial_labels": false,
+    "change_class_boundaries": false,
+    "borrow_other_aspects": false,
+    "run_binary_detection": true,
+    "exclude_from_main_3class_comparison": true,
+    "optional_binary_sentiment_study": true
+  }
+}

@@ -1,0 +1,2770 @@
+[
+  {
+    "experiment_id": "1bcd731b2877",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "general",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:29.568470+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329729.5688095,
+      "cpu_percent": 23.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9553756713867188,
+      "ram_used_gb": 5.8330078125,
+      "process_rss_gb": 0.680999755859375,
+      "disk_free_gb": 229.3490447998047,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.9324095022624435,
+      "balanced_accuracy": 0.5131893413700941,
+      "precision_pos": 0.9285714285714286,
+      "recall_pos": 0.026530612244897958,
+      "f1_pos": 0.051587301587301584,
+      "precision_neg": 0.9324171153301218,
+      "recall_neg": 0.9998480704952902,
+      "f1_neg": 0.9649560117302053,
+      "macro_f1": 0.5082716566587534,
+      "weighted_f1": 0.9016711322095572,
+      "confusion_matrix": [
+        [
+          6581,
+          1
+        ],
+        [
+          477,
+          13
+        ]
+      ],
+      "roc_auc": 0.8145145387234201
+    },
+    "primary_score": 0.051587301587301584,
+    "n_train": 32996,
+    "n_eval": 7072,
+    "train_sec": 1.803343000006862,
+    "inference_sec": 0.0025102999934460968,
+    "peak_memory_rss_gb": 0.7128105163574219,
+    "finished_utc": "2026-12-15T10:15:31.642506+00:00",
+    "resources_after": {
+      "timestamp": 1797329731.5417678,
+      "cpu_percent": 26.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.972808837890625,
+      "ram_used_gb": 5.815574645996094,
+      "process_rss_gb": 0.7128105163574219,
+      "disk_free_gb": 229.34871292114258,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "db193519b3b6",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "general",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:32.033441+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329732.0337718,
+      "cpu_percent": 28.6,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0039596557617188,
+      "ram_used_gb": 5.784423828125,
+      "process_rss_gb": 0.6810302734375,
+      "disk_free_gb": 229.34871292114258,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.9331165158371041,
+      "balanced_accuracy": 0.5626802224992093,
+      "precision_pos": 0.5752212389380531,
+      "recall_pos": 0.1326530612244898,
+      "f1_pos": 0.2155887230514096,
+      "precision_neg": 0.9389280068975427,
+      "recall_neg": 0.9927073837739289,
+      "f1_neg": 0.9650690495532088,
+      "macro_f1": 0.5903288863023092,
+      "weighted_f1": 0.913139558604979,
+      "confusion_matrix": [
+        [
+          6534,
+          48
+        ],
+        [
+          425,
+          65
+        ]
+      ],
+      "roc_auc": 0.7836930031812177
+    },
+    "primary_score": 0.2155887230514096,
+    "n_train": 32996,
+    "n_eval": 7072,
+    "train_sec": 0.8674811999953818,
+    "inference_sec": 0.0048454999923706055,
+    "peak_memory_rss_gb": 0.7146377563476562,
+    "finished_utc": "2026-12-15T10:15:33.155640+00:00",
+    "resources_after": {
+      "timestamp": 1797329733.0545857,
+      "cpu_percent": 34.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9636573791503906,
+      "ram_used_gb": 5.824726104736328,
+      "process_rss_gb": 0.7146377563476562,
+      "disk_free_gb": 229.34869766235352,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "a05a6291a975",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "general",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:33.500314+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329733.5007493,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9859848022460938,
+      "ram_used_gb": 5.802398681640625,
+      "process_rss_gb": 0.6828651428222656,
+      "disk_free_gb": 229.34869766235352,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.9305712669683258,
+      "balanced_accuracy": 0.4999240352476451,
+      "precision_pos": 0.0,
+      "recall_pos": 0.0,
+      "f1_pos": 0.0,
+      "precision_neg": 0.9307028708810635,
+      "recall_neg": 0.9998480704952902,
+      "f1_neg": 0.964037207939647,
+      "macro_f1": 0.4820186039698235,
+      "weighted_f1": 0.8972416434755028,
+      "confusion_matrix": [
+        [
+          6581,
+          1
+        ],
+        [
+          490,
+          0
+        ]
+      ],
+      "roc_auc": 0.7188978599644051
+    },
+    "primary_score": 0.0,
+    "n_train": 32996,
+    "n_eval": 7072,
+    "train_sec": 0.05985839999630116,
+    "inference_sec": 0.02262100001098588,
+    "peak_memory_rss_gb": 0.7157058715820312,
+    "finished_utc": "2026-12-15T10:15:33.855031+00:00",
+    "resources_after": {
+      "timestamp": 1797329733.754001,
+      "cpu_percent": 26.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9527511596679688,
+      "ram_used_gb": 5.83563232421875,
+      "process_rss_gb": 0.7157058715820312,
+      "disk_free_gb": 229.34868240356445,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "18a6273ced69",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "general",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:34.239326+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329734.2396228,
+      "cpu_percent": 25.9,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9816474914550781,
+      "ram_used_gb": 5.806735992431641,
+      "process_rss_gb": 0.6839218139648438,
+      "disk_free_gb": 229.34868240356445,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.9305712669683258,
+      "balanced_accuracy": 0.5207017902876739,
+      "precision_pos": 0.4888888888888889,
+      "recall_pos": 0.044897959183673466,
+      "f1_pos": 0.08224299065420561,
+      "precision_neg": 0.9333997438451687,
+      "recall_neg": 0.9965056213916743,
+      "f1_neg": 0.9639209346755824,
+      "macro_f1": 0.523081962664894,
+      "weighted_f1": 0.9028318237351871,
+      "confusion_matrix": [
+        [
+          6559,
+          23
+        ],
+        [
+          468,
+          22
+        ]
+      ],
+      "roc_auc": 0.7188978599644051
+    },
+    "primary_score": 0.08224299065420561,
+    "n_train": 32996,
+    "n_eval": 7072,
+    "train_sec": 0.0412744999921415,
+    "inference_sec": 0.006415199997718446,
+    "peak_memory_rss_gb": 0.7157211303710938,
+    "finished_utc": "2026-12-15T10:15:34.557770+00:00",
+    "resources_after": {
+      "timestamp": 1797329734.4566674,
+      "cpu_percent": 29.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9498634338378906,
+      "ram_used_gb": 5.838520050048828,
+      "process_rss_gb": 0.7157211303710938,
+      "disk_free_gb": 229.3486671447754,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "3a87c1712c87",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "food",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:34.914962+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329734.9152997,
+      "cpu_percent": 27.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9854164123535156,
+      "ram_used_gb": 5.802967071533203,
+      "process_rss_gb": 0.6839408874511719,
+      "disk_free_gb": 229.3486671447754,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8061164764413228,
+      "balanced_accuracy": 0.741910414814682,
+      "precision_pos": 0.8290944123314066,
+      "recall_pos": 0.9076144273360051,
+      "f1_pos": 0.8665793978451314,
+      "precision_neg": 0.7335766423357665,
+      "recall_neg": 0.5762064022933588,
+      "f1_neg": 0.6454375167246454,
+      "macro_f1": 0.7560084572848884,
+      "weighted_f1": 0.7988518653333994,
+      "confusion_matrix": [
+        [
+          1206,
+          887
+        ],
+        [
+          438,
+          4303
+        ]
+      ],
+      "roc_auc": 0.8771614746597094
+    },
+    "primary_score": 0.8665793978451314,
+    "n_train": 31888,
+    "n_eval": 6834,
+    "train_sec": 2.2303207000077236,
+    "inference_sec": 0.0023950999893713742,
+    "peak_memory_rss_gb": 0.7145500183105469,
+    "finished_utc": "2026-12-15T10:15:37.418645+00:00",
+    "resources_after": {
+      "timestamp": 1797329737.3178673,
+      "cpu_percent": 25.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9514999389648438,
+      "ram_used_gb": 5.836883544921875,
+      "process_rss_gb": 0.7145500183105469,
+      "disk_free_gb": 229.34864807128906,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "dbaea5dbb4e5",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "food",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:37.774065+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329737.7744308,
+      "cpu_percent": 23.7,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9795417785644531,
+      "ram_used_gb": 5.808841705322266,
+      "process_rss_gb": 0.683990478515625,
+      "disk_free_gb": 229.34864807128906,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8078724026924202,
+      "balanced_accuracy": 0.7633236832772796,
+      "precision_pos": 0.8497959183673469,
+      "recall_pos": 0.8782957182029107,
+      "f1_pos": 0.8638108080074681,
+      "precision_neg": 0.7016546018614271,
+      "recall_neg": 0.6483516483516484,
+      "f1_neg": 0.6739508318847778,
+      "macro_f1": 0.768880819946123,
+      "weighted_f1": 0.8056637594232142,
+      "confusion_matrix": [
+        [
+          1357,
+          736
+        ],
+        [
+          577,
+          4164
+        ]
+      ],
+      "roc_auc": 0.8740577489694811
+    },
+    "primary_score": 0.8638108080074681,
+    "n_train": 31888,
+    "n_eval": 6834,
+    "train_sec": 0.9832539999915753,
+    "inference_sec": 0.00514639999892097,
+    "peak_memory_rss_gb": 0.7146072387695312,
+    "finished_utc": "2026-12-15T10:15:39.017167+00:00",
+    "resources_after": {
+      "timestamp": 1797329738.9160032,
+      "cpu_percent": 30.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9601249694824219,
+      "ram_used_gb": 5.828258514404297,
+      "process_rss_gb": 0.7146072387695312,
+      "disk_free_gb": 229.34862899780273,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "23f32ccba2e3",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "food",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:39.364816+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329739.365183,
+      "cpu_percent": 22.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9906196594238281,
+      "ram_used_gb": 5.797763824462891,
+      "process_rss_gb": 0.684051513671875,
+      "disk_free_gb": 229.34862899780273,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7690956979806848,
+      "balanced_accuracy": 0.6874751396087015,
+      "precision_pos": 0.7954418083317766,
+      "recall_pos": 0.898122758911622,
+      "f1_pos": 0.8436695066376065,
+      "precision_neg": 0.673869007427414,
+      "recall_neg": 0.4768275203057812,
+      "f1_neg": 0.5584778959149412,
+      "macro_f1": 0.7010737012762739,
+      "weighted_f1": 0.7563259243662371,
+      "confusion_matrix": [
+        [
+          998,
+          1095
+        ],
+        [
+          483,
+          4258
+        ]
+      ],
+      "roc_auc": 0.8336010806504097
+    },
+    "primary_score": 0.8436695066376065,
+    "n_train": 31888,
+    "n_eval": 6834,
+    "train_sec": 0.048528300001635216,
+    "inference_sec": 0.008980899991001934,
+    "peak_memory_rss_gb": 0.7146835327148438,
+    "finished_utc": "2026-12-15T10:15:39.692225+00:00",
+    "resources_after": {
+      "timestamp": 1797329739.5910397,
+      "cpu_percent": 36.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9611396789550781,
+      "ram_used_gb": 5.827243804931641,
+      "process_rss_gb": 0.7146835327148438,
+      "disk_free_gb": 229.3486099243164,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "f3b41abbd0d2",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "food",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:40.046354+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329740.0466337,
+      "cpu_percent": 26.7,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9922943115234375,
+      "ram_used_gb": 5.796089172363281,
+      "process_rss_gb": 0.6841163635253906,
+      "disk_free_gb": 229.3485870361328,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7711442786069652,
+      "balanced_accuracy": 0.7433904741480653,
+      "precision_pos": 0.8490441661173368,
+      "recall_pos": 0.8150179287070238,
+      "f1_pos": 0.8316831683168316,
+      "precision_neg": 0.615856329391152,
+      "recall_neg": 0.6717630195891066,
+      "f1_neg": 0.6425959780621572,
+      "macro_f1": 0.7371395731894944,
+      "weighted_f1": 0.7737727952991211,
+      "confusion_matrix": [
+        [
+          1406,
+          687
+        ],
+        [
+          877,
+          3864
+        ]
+      ],
+      "roc_auc": 0.8336010806504097
+    },
+    "primary_score": 0.8316831683168316,
+    "n_train": 31888,
+    "n_eval": 6834,
+    "train_sec": 0.04640020000806544,
+    "inference_sec": 0.008389599999645725,
+    "peak_memory_rss_gb": 0.7147064208984375,
+    "finished_utc": "2026-12-15T10:15:40.355066+00:00",
+    "resources_after": {
+      "timestamp": 1797329740.2539957,
+      "cpu_percent": 28.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9600715637207031,
+      "ram_used_gb": 5.828311920166016,
+      "process_rss_gb": 0.7147064208984375,
+      "disk_free_gb": 229.34856796264648,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "beafb1e823a8",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "interior",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:40.725728+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329740.7261145,
+      "cpu_percent": 28.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9915924072265625,
+      "ram_used_gb": 5.796791076660156,
+      "process_rss_gb": 0.6841468811035156,
+      "disk_free_gb": 229.34856796264648,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8092152627789777,
+      "balanced_accuracy": 0.7417446034735184,
+      "precision_pos": 0.831547283323933,
+      "recall_pos": 0.9115828524319868,
+      "f1_pos": 0.8697276570642022,
+      "precision_neg": 0.7361623616236163,
+      "recall_neg": 0.5719063545150501,
+      "f1_neg": 0.6437214304920678,
+      "macro_f1": 0.7567245437781349,
+      "weighted_f1": 0.801616637306754,
+      "confusion_matrix": [
+        [
+          1197,
+          896
+        ],
+        [
+          429,
+          4423
+        ]
+      ],
+      "roc_auc": 0.877347902106854
+    },
+    "primary_score": 0.8697276570642022,
+    "n_train": 32403,
+    "n_eval": 6945,
+    "train_sec": 2.1021910999988904,
+    "inference_sec": 0.002986200008308515,
+    "peak_memory_rss_gb": 0.7137298583984375,
+    "finished_utc": "2026-12-15T10:15:43.085800+00:00",
+    "resources_after": {
+      "timestamp": 1797329742.984951,
+      "cpu_percent": 29.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9731712341308594,
+      "ram_used_gb": 5.815212249755859,
+      "process_rss_gb": 0.7137298583984375,
+      "disk_free_gb": 229.34854888916016,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "356108f99356",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "interior",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:43.438300+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329743.438549,
+      "cpu_percent": 29.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0033836364746094,
+      "ram_used_gb": 5.784999847412109,
+      "process_rss_gb": 0.6826019287109375,
+      "disk_free_gb": 229.34854888916016,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8105111591072715,
+      "balanced_accuracy": 0.7616898317281844,
+      "precision_pos": 0.8502377179080824,
+      "recall_pos": 0.8845836768342952,
+      "f1_pos": 0.8670707070707071,
+      "precision_neg": 0.7047970479704797,
+      "recall_neg": 0.6387959866220736,
+      "f1_neg": 0.6701754385964912,
+      "macro_f1": 0.7686230728335992,
+      "weighted_f1": 0.8077327953476642,
+      "confusion_matrix": [
+        [
+          1337,
+          756
+        ],
+        [
+          560,
+          4292
+        ]
+      ],
+      "roc_auc": 0.8749249155804946
+    },
+    "primary_score": 0.8670707070707071,
+    "n_train": 32403,
+    "n_eval": 6945,
+    "train_sec": 0.8984064999967813,
+    "inference_sec": 0.004125999999814667,
+    "peak_memory_rss_gb": 0.7137680053710938,
+    "finished_utc": "2026-12-15T10:15:44.591968+00:00",
+    "resources_after": {
+      "timestamp": 1797329744.4907112,
+      "cpu_percent": 34.6,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9772796630859375,
+      "ram_used_gb": 5.811103820800781,
+      "process_rss_gb": 0.7137680053710938,
+      "disk_free_gb": 229.34852600097656,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "1165b243df9a",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "interior",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:44.945996+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329744.9463847,
+      "cpu_percent": 29.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0071258544921875,
+      "ram_used_gb": 5.781257629394531,
+      "process_rss_gb": 0.6826438903808594,
+      "disk_free_gb": 229.34852600097656,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7710583153347732,
+      "balanced_accuracy": 0.6853662485047123,
+      "precision_pos": 0.7975191535935789,
+      "recall_pos": 0.9010717230008244,
+      "f1_pos": 0.8461389587768531,
+      "precision_neg": 0.671907040328093,
+      "recall_neg": 0.46966077400860007,
+      "f1_neg": 0.5528683914510686,
+      "macro_f1": 0.6995036751139608,
+      "weighted_f1": 0.7577566265359795,
+      "confusion_matrix": [
+        [
+          983,
+          1110
+        ],
+        [
+          480,
+          4372
+        ]
+      ],
+      "roc_auc": 0.8348296386218892
+    },
+    "primary_score": 0.8461389587768531,
+    "n_train": 32403,
+    "n_eval": 6945,
+    "train_sec": 0.0495260000025155,
+    "inference_sec": 0.009101800009375438,
+    "peak_memory_rss_gb": 0.7137870788574219,
+    "finished_utc": "2026-12-15T10:15:45.286505+00:00",
+    "resources_after": {
+      "timestamp": 1797329745.185602,
+      "cpu_percent": 27.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9772529602050781,
+      "ram_used_gb": 5.811130523681641,
+      "process_rss_gb": 0.7137870788574219,
+      "disk_free_gb": 229.34850692749023,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "2ce67bfad24d",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "interior",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:45.647922+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329745.648395,
+      "cpu_percent": 29.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.007709503173828,
+      "ram_used_gb": 5.780673980712891,
+      "process_rss_gb": 0.6826629638671875,
+      "disk_free_gb": 229.3484992980957,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7722102231821454,
+      "balanced_accuracy": 0.7425647715129418,
+      "precision_pos": 0.8508583690987125,
+      "recall_pos": 0.8171887881286067,
+      "f1_pos": 0.8336837678721615,
+      "precision_neg": 0.611816192560175,
+      "recall_neg": 0.6679407548972767,
+      "f1_neg": 0.6386477843764276,
+      "macro_f1": 0.7361657761242946,
+      "weighted_f1": 0.7749061849410497,
+      "confusion_matrix": [
+        [
+          1398,
+          695
+        ],
+        [
+          887,
+          3965
+        ]
+      ],
+      "roc_auc": 0.8348296386218892
+    },
+    "primary_score": 0.8336837678721615,
+    "n_train": 32403,
+    "n_eval": 6945,
+    "train_sec": 0.057727899999008514,
+    "inference_sec": 0.008757199990213849,
+    "peak_memory_rss_gb": 0.71380615234375,
+    "finished_utc": "2026-12-15T10:15:45.979046+00:00",
+    "resources_after": {
+      "timestamp": 1797329745.8781786,
+      "cpu_percent": 24.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9780960083007812,
+      "ram_used_gb": 5.8102874755859375,
+      "process_rss_gb": 0.71380615234375,
+      "disk_free_gb": 229.34848022460938,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "e396e8a912e5",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "service",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:46.326880+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329746.327228,
+      "cpu_percent": 25.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0078277587890625,
+      "ram_used_gb": 5.780555725097656,
+      "process_rss_gb": 0.6826858520507812,
+      "disk_free_gb": 229.3484764099121,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8087940418218276,
+      "balanced_accuracy": 0.7396902589615602,
+      "precision_pos": 0.8311591502049944,
+      "recall_pos": 0.9122519942728574,
+      "f1_pos": 0.8698196001950268,
+      "precision_neg": 0.7345297029702971,
+      "recall_neg": 0.5671285236502628,
+      "f1_neg": 0.6400647074683203,
+      "macro_f1": 0.7549421538316736,
+      "weighted_f1": 0.800945783168817,
+      "confusion_matrix": [
+        [
+          1187,
+          906
+        ],
+        [
+          429,
+          4460
+        ]
+      ],
+      "roc_auc": 0.87676567920594
+    },
+    "primary_score": 0.8698196001950268,
+    "n_train": 32574,
+    "n_eval": 6982,
+    "train_sec": 2.1078476999973645,
+    "inference_sec": 0.00254539999878034,
+    "peak_memory_rss_gb": 0.714019775390625,
+    "finished_utc": "2026-12-15T10:15:48.689723+00:00",
+    "resources_after": {
+      "timestamp": 1797329748.5887494,
+      "cpu_percent": 25.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.9796028137207031,
+      "ram_used_gb": 5.808780670166016,
+      "process_rss_gb": 0.714019775390625,
+      "disk_free_gb": 229.34845733642578,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "9e4999ec4cf5",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "service",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:49.042873+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329749.0431855,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0113258361816406,
+      "ram_used_gb": 5.777057647705078,
+      "process_rss_gb": 0.6827163696289062,
+      "disk_free_gb": 229.34845733642578,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8097966198796906,
+      "balanced_accuracy": 0.7600795959845112,
+      "precision_pos": 0.8501474926253687,
+      "recall_pos": 0.8842299038658212,
+      "f1_pos": 0.8668538199318228,
+      "precision_neg": 0.7016341591987348,
+      "recall_neg": 0.6359292881032012,
+      "f1_neg": 0.6671679197994987,
+      "macro_f1": 0.7670108698656608,
+      "weighted_f1": 0.8069938100525683,
+      "confusion_matrix": [
+        [
+          1331,
+          762
+        ],
+        [
+          566,
+          4323
+        ]
+      ],
+      "roc_auc": 0.8740319859602722
+    },
+    "primary_score": 0.8668538199318228,
+    "n_train": 32574,
+    "n_eval": 6982,
+    "train_sec": 1.0104373000067426,
+    "inference_sec": 0.004748300008941442,
+    "peak_memory_rss_gb": 0.7140655517578125,
+    "finished_utc": "2026-12-15T10:15:50.314591+00:00",
+    "resources_after": {
+      "timestamp": 1797329750.2134175,
+      "cpu_percent": 30.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0241622924804688,
+      "ram_used_gb": 5.76422119140625,
+      "process_rss_gb": 0.7140655517578125,
+      "disk_free_gb": 229.34843826293945,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "2f8e22086fb9",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "service",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:50.677959+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329750.678367,
+      "cpu_percent": 26.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0544586181640625,
+      "ram_used_gb": 5.733924865722656,
+      "process_rss_gb": 0.6827583312988281,
+      "disk_free_gb": 229.34843826293945,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7722715554282441,
+      "balanced_accuracy": 0.685877214730808,
+      "precision_pos": 0.7989849555918072,
+      "recall_pos": 0.9016158723665372,
+      "f1_pos": 0.8472035364212954,
+      "precision_neg": 0.6716723549488055,
+      "recall_neg": 0.47013855709507885,
+      "f1_neg": 0.5531197301854974,
+      "macro_f1": 0.7001616333033964,
+      "weighted_f1": 0.7590457870011399,
+      "confusion_matrix": [
+        [
+          984,
+          1109
+        ],
+        [
+          481,
+          4408
+        ]
+      ],
+      "roc_auc": 0.8338984021483332
+    },
+    "primary_score": 0.8472035364212954,
+    "n_train": 32574,
+    "n_eval": 6982,
+    "train_sec": 0.049167699995450675,
+    "inference_sec": 0.009242699990863912,
+    "peak_memory_rss_gb": 0.7140998840332031,
+    "finished_utc": "2026-12-15T10:15:51.018290+00:00",
+    "resources_after": {
+      "timestamp": 1797329750.9174778,
+      "cpu_percent": 24.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0231666564941406,
+      "ram_used_gb": 5.765216827392578,
+      "process_rss_gb": 0.7140998840332031,
+      "disk_free_gb": 229.34841918945312,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "dc9301ed6728",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "service",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:51.392453+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329751.3928094,
+      "cpu_percent": 25.9,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0545578002929688,
+      "ram_used_gb": 5.73382568359375,
+      "process_rss_gb": 0.6827888488769531,
+      "disk_free_gb": 229.34841918945312,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.7719851045545689,
+      "balanced_accuracy": 0.7415507203051557,
+      "precision_pos": 0.8509687034277198,
+      "recall_pos": 0.8175496011454285,
+      "f1_pos": 0.8339244731900689,
+      "precision_neg": 0.6096280087527353,
+      "recall_neg": 0.6655518394648829,
+      "f1_neg": 0.6363636363636364,
+      "macro_f1": 0.7351440547768526,
+      "weighted_f1": 0.7747014953215895,
+      "confusion_matrix": [
+        [
+          1393,
+          700
+        ],
+        [
+          892,
+          3997
+        ]
+      ],
+      "roc_auc": 0.8338984021483332
+    },
+    "primary_score": 0.8339244731900689,
+    "n_train": 32574,
+    "n_eval": 6982,
+    "train_sec": 0.04460259999905247,
+    "inference_sec": 0.007348800005274825,
+    "peak_memory_rss_gb": 0.714111328125,
+    "finished_utc": "2026-12-15T10:15:51.700566+00:00",
+    "resources_after": {
+      "timestamp": 1797329751.5994303,
+      "cpu_percent": 27.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0235748291015625,
+      "ram_used_gb": 5.764808654785156,
+      "process_rss_gb": 0.714111328125,
+      "disk_free_gb": 229.3484001159668,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "8770546424ea",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "food",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:52.052831+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329752.0530922,
+      "cpu_percent": 29.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0535545349121094,
+      "ram_used_gb": 5.734828948974609,
+      "process_rss_gb": 0.6828155517578125,
+      "disk_free_gb": 229.3484001159668,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8662729381986922,
+      "balanced_accuracy": 0.4947823918342547,
+      "macro_f1": 0.5089002058267232,
+      "weighted_f1": 0.8367374698075255,
+      "per_class": {
+        "neg": {
+          "precision": 0.71875,
+          "recall": 0.5007776049766719,
+          "f1": 0.5902841429880843,
+          "support": 643
+        },
+        "neu": {
+          "precision": 1.0,
+          "recall": 0.004273504273504274,
+          "f1": 0.00851063829787234,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8816402609506058,
+          "recall": 0.979296066252588,
+          "f1": 0.9279058361942129,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          322,
+          0,
+          321
+        ],
+        [
+          46,
+          1,
+          187
+        ],
+        [
+          80,
+          0,
+          3784
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.72      0.50      0.59       643\n         neu       1.00      0.00      0.01       234\n         pos       0.88      0.98      0.93      3864\n\n    accuracy                           0.87      4741\n   macro avg       0.87      0.49      0.51      4741\nweighted avg       0.87      0.87      0.84      4741\n"
+    },
+    "primary_score": 0.5089002058267232,
+    "n_train": 22125,
+    "n_eval": 4741,
+    "train_sec": 2.9276975999964634,
+    "inference_sec": 0.004707400003098883,
+    "peak_memory_rss_gb": 0.7077217102050781,
+    "finished_utc": "2026-12-15T10:15:55.231922+00:00",
+    "resources_after": {
+      "timestamp": 1797329755.130509,
+      "cpu_percent": 37.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0548439025878906,
+      "ram_used_gb": 5.733539581298828,
+      "process_rss_gb": 0.7077217102050781,
+      "disk_free_gb": 229.34838485717773,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "a259bc8fe21c",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "food",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:55.605785+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329755.6061904,
+      "cpu_percent": 29.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0813446044921875,
+      "ram_used_gb": 5.707038879394531,
+      "process_rss_gb": 0.6828536987304688,
+      "disk_free_gb": 229.34838485717773,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8628981227589116,
+      "balanced_accuracy": 0.5227317219760929,
+      "macro_f1": 0.5348213371702881,
+      "weighted_f1": 0.8426253732033313,
+      "per_class": {
+        "neg": {
+          "precision": 0.6487455197132617,
+          "recall": 0.5629860031104199,
+          "f1": 0.6028309741881765,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.23809523809523808,
+          "recall": 0.042735042735042736,
+          "f1": 0.07246376811594203,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8980922482492152,
+          "recall": 0.9624741200828157,
+          "f1": 0.9291692692067458,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          362,
+          16,
+          265
+        ],
+        [
+          67,
+          10,
+          157
+        ],
+        [
+          129,
+          16,
+          3719
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.65      0.56      0.60       643\n         neu       0.24      0.04      0.07       234\n         pos       0.90      0.96      0.93      3864\n\n    accuracy                           0.86      4741\n   macro avg       0.59      0.52      0.53      4741\nweighted avg       0.83      0.86      0.84      4741\n"
+    },
+    "primary_score": 0.5348213371702881,
+    "n_train": 22125,
+    "n_eval": 4741,
+    "train_sec": 1.882880799996201,
+    "inference_sec": 0.007202199994935654,
+    "peak_memory_rss_gb": 0.7088508605957031,
+    "finished_utc": "2026-12-15T10:15:57.759865+00:00",
+    "resources_after": {
+      "timestamp": 1797329757.6590993,
+      "cpu_percent": 24.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.056995391845703,
+      "ram_used_gb": 5.731388092041016,
+      "process_rss_gb": 0.7088508605957031,
+      "disk_free_gb": 229.34836196899414,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "b509b0a1a97b",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "food",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:58.124856+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329758.125186,
+      "cpu_percent": 24.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0815658569335938,
+      "ram_used_gb": 5.706817626953125,
+      "process_rss_gb": 0.6828651428222656,
+      "disk_free_gb": 229.34835815429688,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.817970892216832,
+      "balanced_accuracy": 0.3423195274909387,
+      "macro_f1": 0.31787835251468777,
+      "weighted_f1": 0.740560806979222,
+      "per_class": {
+        "neg": {
+          "precision": 0.75,
+          "recall": 0.027993779160186624,
+          "f1": 0.053973013493253376,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8183167267330931,
+          "recall": 0.9989648033126294,
+          "f1": 0.89966204405081,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          18,
+          0,
+          625
+        ],
+        [
+          2,
+          0,
+          232
+        ],
+        [
+          4,
+          0,
+          3860
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.75      0.03      0.05       643\n         neu       0.00      0.00      0.00       234\n         pos       0.82      1.00      0.90      3864\n\n    accuracy                           0.82      4741\n   macro avg       0.52      0.34      0.32      4741\nweighted avg       0.77      0.82      0.74      4741\n"
+    },
+    "primary_score": 0.31787835251468777,
+    "n_train": 22125,
+    "n_eval": 4741,
+    "train_sec": 0.04122329999518115,
+    "inference_sec": 0.008383500011404976,
+    "peak_memory_rss_gb": 0.7099800109863281,
+    "finished_utc": "2026-12-15T10:15:58.424125+00:00",
+    "resources_after": {
+      "timestamp": 1797329758.3235238,
+      "cpu_percent": 24.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0551834106445312,
+      "ram_used_gb": 5.7332000732421875,
+      "process_rss_gb": 0.7099800109863281,
+      "disk_free_gb": 229.3483428955078,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "4718e220eb83",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "food",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:58.790269+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329758.7906728,
+      "cpu_percent": 27.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0810775756835938,
+      "ram_used_gb": 5.707305908203125,
+      "process_rss_gb": 0.6828765869140625,
+      "disk_free_gb": 229.3483428955078,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8470786753849399,
+      "balanced_accuracy": 0.47526445325485156,
+      "macro_f1": 0.4817680302834127,
+      "weighted_f1": 0.8186339537072674,
+      "per_class": {
+        "neg": {
+          "precision": 0.5983772819472617,
+          "recall": 0.45878693623639194,
+          "f1": 0.5193661971830986,
+          "support": 643
+        },
+        "neu": {
+          "precision": 0.3333333333333333,
+          "recall": 0.004273504273504274,
+          "f1": 0.008438818565400843,
+          "support": 234
+        },
+        "pos": {
+          "precision": 0.8763250883392226,
+          "recall": 0.9627329192546584,
+          "f1": 0.9174990751017388,
+          "support": 3864
+        }
+      },
+      "confusion_matrix": [
+        [
+          295,
+          1,
+          347
+        ],
+        [
+          55,
+          1,
+          178
+        ],
+        [
+          143,
+          1,
+          3720
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.60      0.46      0.52       643\n         neu       0.33      0.00      0.01       234\n         pos       0.88      0.96      0.92      3864\n\n    accuracy                           0.85      4741\n   macro avg       0.60      0.48      0.48      4741\nweighted avg       0.81      0.85      0.82      4741\n"
+    },
+    "primary_score": 0.4817680302834127,
+    "n_train": 22125,
+    "n_eval": 4741,
+    "train_sec": 0.04354139999486506,
+    "inference_sec": 0.008140299993101507,
+    "peak_memory_rss_gb": 0.7099990844726562,
+    "finished_utc": "2026-12-15T10:15:59.106937+00:00",
+    "resources_after": {
+      "timestamp": 1797329759.006147,
+      "cpu_percent": 28.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.055492401123047,
+      "ram_used_gb": 5.732891082763672,
+      "process_rss_gb": 0.7099990844726562,
+      "disk_free_gb": 229.34832763671875,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "512da34e05b6",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "interior",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:15:59.466837+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329759.4671006,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0805511474609375,
+      "ram_used_gb": 5.707832336425781,
+      "process_rss_gb": 0.6829032897949219,
+      "disk_free_gb": 229.34832763671875,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8481038746908491,
+      "balanced_accuracy": 0.3836147763613176,
+      "macro_f1": 0.38985279025660907,
+      "weighted_f1": 0.7927244852939227,
+      "per_class": {
+        "neg": {
+          "precision": 0.6037735849056604,
+          "recall": 0.15421686746987953,
+          "f1": 0.2456813819577735,
+          "support": 415
+        },
+        "neu": {
+          "precision": 1.0,
+          "recall": 0.0027624309392265192,
+          "f1": 0.005509641873278237,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8535300316122234,
+          "recall": 0.9938650306748467,
+          "f1": 0.9183673469387755,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          64,
+          0,
+          351
+        ],
+        [
+          17,
+          1,
+          344
+        ],
+        [
+          25,
+          0,
+          4050
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.60      0.15      0.25       415\n         neu       1.00      0.00      0.01       362\n         pos       0.85      0.99      0.92      4075\n\n    accuracy                           0.85      4852\n   macro avg       0.82      0.38      0.39      4852\nweighted avg       0.84      0.85      0.79      4852\n"
+    },
+    "primary_score": 0.38985279025660907,
+    "n_train": 22640,
+    "n_eval": 4852,
+    "train_sec": 4.242987199992058,
+    "inference_sec": 0.008939299994381145,
+    "peak_memory_rss_gb": 0.708343505859375,
+    "finished_utc": "2026-12-15T10:16:03.978113+00:00",
+    "resources_after": {
+      "timestamp": 1797329763.8772657,
+      "cpu_percent": 37.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0334205627441406,
+      "ram_used_gb": 5.754962921142578,
+      "process_rss_gb": 0.708343505859375,
+      "disk_free_gb": 229.3483123779297,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "055866a2b2c3",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "interior",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:04.348537+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329764.3490694,
+      "cpu_percent": 47.1,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0580215454101562,
+      "ram_used_gb": 5.7303619384765625,
+      "process_rss_gb": 0.6829071044921875,
+      "disk_free_gb": 229.34830474853516,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8466611706512778,
+      "balanced_accuracy": 0.42257065410406164,
+      "macro_f1": 0.4386990511509125,
+      "weighted_f1": 0.806704557138797,
+      "per_class": {
+        "neg": {
+          "precision": 0.4930232558139535,
+          "recall": 0.25542168674698795,
+          "f1": 0.33650793650793653,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.25,
+          "recall": 0.03314917127071823,
+          "f1": 0.05853658536585366,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8694704728699063,
+          "recall": 0.9791411042944785,
+          "f1": 0.9210526315789473,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          106,
+          18,
+          291
+        ],
+        [
+          42,
+          12,
+          308
+        ],
+        [
+          67,
+          18,
+          3990
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.49      0.26      0.34       415\n         neu       0.25      0.03      0.06       362\n         pos       0.87      0.98      0.92      4075\n\n    accuracy                           0.85      4852\n   macro avg       0.54      0.42      0.44      4852\nweighted avg       0.79      0.85      0.81      4852\n"
+    },
+    "primary_score": 0.4386990511509125,
+    "n_train": 22640,
+    "n_eval": 4852,
+    "train_sec": 1.7198853000008967,
+    "inference_sec": 0.005235699994955212,
+    "peak_memory_rss_gb": 0.7094879150390625,
+    "finished_utc": "2026-12-15T10:16:06.345441+00:00",
+    "resources_after": {
+      "timestamp": 1797329766.2448246,
+      "cpu_percent": 30.2,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0548095703125,
+      "ram_used_gb": 5.733573913574219,
+      "process_rss_gb": 0.7094879150390625,
+      "disk_free_gb": 229.3482894897461,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "7b5662b5e310",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "interior",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:06.693510+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329766.6938097,
+      "cpu_percent": 30.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0813217163085938,
+      "ram_used_gb": 5.707061767578125,
+      "process_rss_gb": 0.6829605102539062,
+      "disk_free_gb": 229.3482894897461,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8396537510305029,
+      "balanced_accuracy": 0.3332515337423313,
+      "macro_f1": 0.30427963253416984,
+      "weighted_f1": 0.7666567410820746,
+      "per_class": {
+        "neg": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8398268398268398,
+          "recall": 0.9997546012269939,
+          "f1": 0.9128388976025095,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          415
+        ],
+        [
+          0,
+          0,
+          362
+        ],
+        [
+          1,
+          0,
+          4074
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.00      0.00      0.00       415\n         neu       0.00      0.00      0.00       362\n         pos       0.84      1.00      0.91      4075\n\n    accuracy                           0.84      4852\n   macro avg       0.28      0.33      0.30      4852\nweighted avg       0.71      0.84      0.77      4852\n"
+    },
+    "primary_score": 0.30427963253416984,
+    "n_train": 22640,
+    "n_eval": 4852,
+    "train_sec": 0.03685619999305345,
+    "inference_sec": 0.006517800007713959,
+    "peak_memory_rss_gb": 0.7106285095214844,
+    "finished_utc": "2026-12-15T10:16:06.990131+00:00",
+    "resources_after": {
+      "timestamp": 1797329766.889302,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0547561645507812,
+      "ram_used_gb": 5.7336273193359375,
+      "process_rss_gb": 0.7106285095214844,
+      "disk_free_gb": 229.34827423095703,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "084f78766d5c",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "interior",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:07.355653+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329767.3560383,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0896682739257812,
+      "ram_used_gb": 5.6987152099609375,
+      "process_rss_gb": 0.6829795837402344,
+      "disk_free_gb": 229.34827423095703,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.843363561417972,
+      "balanced_accuracy": 0.38955133417104,
+      "macro_f1": 0.3930926851294006,
+      "weighted_f1": 0.7927423045988911,
+      "per_class": {
+        "neg": {
+          "precision": 0.46060606060606063,
+          "recall": 0.18313253012048192,
+          "f1": 0.2620689655172414,
+          "support": 415
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 362
+        },
+        "pos": {
+          "precision": 0.8577530969671081,
+          "recall": 0.985521472392638,
+          "f1": 0.9172090898709604,
+          "support": 4075
+        }
+      },
+      "confusion_matrix": [
+        [
+          76,
+          2,
+          337
+        ],
+        [
+          33,
+          0,
+          329
+        ],
+        [
+          56,
+          3,
+          4016
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.46      0.18      0.26       415\n         neu       0.00      0.00      0.00       362\n         pos       0.86      0.99      0.92      4075\n\n    accuracy                           0.84      4852\n   macro avg       0.44      0.39      0.39      4852\nweighted avg       0.76      0.84      0.79      4852\n"
+    },
+    "primary_score": 0.3930926851294006,
+    "n_train": 22640,
+    "n_eval": 4852,
+    "train_sec": 0.044418599994969554,
+    "inference_sec": 0.008420800004387274,
+    "peak_memory_rss_gb": 0.7106399536132812,
+    "finished_utc": "2026-12-15T10:16:07.672626+00:00",
+    "resources_after": {
+      "timestamp": 1797329767.5716667,
+      "cpu_percent": 25.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.063396453857422,
+      "ram_used_gb": 5.724987030029297,
+      "process_rss_gb": 0.7106399536132812,
+      "disk_free_gb": 229.34825897216797,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "6979db4a1863",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "service",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:08.022770+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329768.0230901,
+      "cpu_percent": 27.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0891075134277344,
+      "ram_used_gb": 5.699275970458984,
+      "process_rss_gb": 0.6829833984375,
+      "disk_free_gb": 229.34825897216797,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8621394968296175,
+      "balanced_accuracy": 0.5440088316028165,
+      "macro_f1": 0.5438270162223277,
+      "weighted_f1": 0.8375444716897504,
+      "per_class": {
+        "neg": {
+          "precision": 0.757020757020757,
+          "recall": 0.6666666666666666,
+          "f1": 0.7089765580331618,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.8832923832923832,
+          "recall": 0.965359828141783,
+          "f1": 0.9225044906338209,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          620,
+          0,
+          310
+        ],
+        [
+          70,
+          0,
+          165
+        ],
+        [
+          129,
+          0,
+          3595
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.76      0.67      0.71       930\n         neu       0.00      0.00      0.00       235\n         pos       0.88      0.97      0.92      3724\n\n    accuracy                           0.86      4889\n   macro avg       0.55      0.54      0.54      4889\nweighted avg       0.82      0.86      0.84      4889\n"
+    },
+    "primary_score": 0.5438270162223277,
+    "n_train": 22811,
+    "n_eval": 4889,
+    "train_sec": 3.000486799995997,
+    "inference_sec": 0.006343000000924803,
+    "peak_memory_rss_gb": 0.7086372375488281,
+    "finished_utc": "2026-12-15T10:16:11.282087+00:00",
+    "resources_after": {
+      "timestamp": 1797329771.1813278,
+      "cpu_percent": 28.3,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.064128875732422,
+      "ram_used_gb": 5.724254608154297,
+      "process_rss_gb": 0.7086372375488281,
+      "disk_free_gb": 229.3482437133789,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "6d95e5b5387e",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "service",
+    "classifier": "linearsvc",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:11.645296+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329771.6455557,
+      "cpu_percent": 28.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.089061737060547,
+      "ram_used_gb": 5.699321746826172,
+      "process_rss_gb": 0.68304443359375,
+      "disk_free_gb": 229.3482437133789,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.859889547964819,
+      "balanced_accuracy": 0.5543029551523676,
+      "macro_f1": 0.5482333453913217,
+      "weighted_f1": 0.838691025148436,
+      "per_class": {
+        "neg": {
+          "precision": 0.7227722772277227,
+          "recall": 0.7064516129032258,
+          "f1": 0.7145187601957586,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.07692307692307693,
+          "recall": 0.00425531914893617,
+          "f1": 0.008064516129032258,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.8938744643307285,
+          "recall": 0.952201933404941,
+          "f1": 0.9221167598491744,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          657,
+          8,
+          265
+        ],
+        [
+          78,
+          1,
+          156
+        ],
+        [
+          174,
+          4,
+          3546
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.72      0.71      0.71       930\n         neu       0.08      0.00      0.01       235\n         pos       0.89      0.95      0.92      3724\n\n    accuracy                           0.86      4889\n   macro avg       0.56      0.55      0.55      4889\nweighted avg       0.82      0.86      0.84      4889\n"
+    },
+    "primary_score": 0.5482333453913217,
+    "n_train": 22811,
+    "n_eval": 4889,
+    "train_sec": 1.871734500004095,
+    "inference_sec": 0.0075080999959027395,
+    "peak_memory_rss_gb": 0.7097625732421875,
+    "finished_utc": "2026-12-15T10:16:13.773118+00:00",
+    "resources_after": {
+      "timestamp": 1797329773.6723661,
+      "cpu_percent": 36.4,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0639114379882812,
+      "ram_used_gb": 5.7244720458984375,
+      "process_rss_gb": 0.7097625732421875,
+      "disk_free_gb": 229.34822845458984,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "a853350403f1",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "service",
+    "classifier": "mnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:14.150527+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329774.150898,
+      "cpu_percent": 30.0,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0885696411132812,
+      "ram_used_gb": 5.6998138427734375,
+      "process_rss_gb": 0.6830482482910156,
+      "disk_free_gb": 229.34822845458984,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8236858253221517,
+      "balanced_accuracy": 0.44731375289221514,
+      "macro_f1": 0.4663161042996715,
+      "weighted_f1": 0.7789619570298958,
+      "per_class": {
+        "neg": {
+          "precision": 0.9022346368715084,
+          "recall": 0.3473118279569892,
+          "f1": 0.5015527950310559,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.8174795850805562,
+          "recall": 0.9946294307196563,
+          "f1": 0.8973955178679588,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          323,
+          0,
+          607
+        ],
+        [
+          15,
+          0,
+          220
+        ],
+        [
+          20,
+          0,
+          3704
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.90      0.35      0.50       930\n         neu       0.00      0.00      0.00       235\n         pos       0.82      0.99      0.90      3724\n\n    accuracy                           0.82      4889\n   macro avg       0.57      0.45      0.47      4889\nweighted avg       0.79      0.82      0.78      4889\n"
+    },
+    "primary_score": 0.4663161042996715,
+    "n_train": 22811,
+    "n_eval": 4889,
+    "train_sec": 0.03024560000631027,
+    "inference_sec": 0.006359600010910071,
+    "peak_memory_rss_gb": 0.7108879089355469,
+    "finished_utc": "2026-12-15T10:16:14.448987+00:00",
+    "resources_after": {
+      "timestamp": 1797329774.3482382,
+      "cpu_percent": 27.8,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0620994567871094,
+      "ram_used_gb": 5.726284027099609,
+      "process_rss_gb": 0.7108879089355469,
+      "disk_free_gb": 229.34821319580078,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "f3122cbd5196",
+    "profile": "standard",
+    "task": "sentiment",
+    "aspect": "service",
+    "classifier": "cnb",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:16:14.812815+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "word_tfidf",
+      "feature_meta": {
+        "kind": "word_tfidf",
+        "n_features": 50000,
+        "fit_sec": 20.01899830000184,
+        "transform_sec": 4.007744999995339,
+        "max_features": 50000,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "dtype": "float32",
+        "nnz_train": 3525854
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797329774.8132074,
+      "cpu_percent": 34.9,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.088886260986328,
+      "ram_used_gb": 5.699497222900391,
+      "process_rss_gb": 0.6830558776855469,
+      "disk_free_gb": 229.34821319580078,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "fa31c1ae9c11f080",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.8647985273061976,
+      "balanced_accuracy": 0.556735733342573,
+      "macro_f1": 0.5513992078625761,
+      "weighted_f1": 0.8422725134971709,
+      "per_class": {
+        "neg": {
+          "precision": 0.75,
+          "recall": 0.7129032258064516,
+          "f1": 0.7309812568908489,
+          "support": 930
+        },
+        "neu": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 235
+        },
+        "pos": {
+          "precision": 0.8914728682170543,
+          "recall": 0.9573039742212675,
+          "f1": 0.9232163666968795,
+          "support": 3724
+        }
+      },
+      "confusion_matrix": [
+        [
+          663,
+          2,
+          265
+        ],
+        [
+          66,
+          0,
+          169
+        ],
+        [
+          155,
+          4,
+          3565
+        ]
+      ],
+      "classification_report": "              precision    recall  f1-score   support\n\n         neg       0.75      0.71      0.73       930\n         neu       0.00      0.00      0.00       235\n         pos       0.89      0.96      0.92      3724\n\n    accuracy                           0.86      4889\n   macro avg       0.55      0.56      0.55      4889\nweighted avg       0.82      0.86      0.84      4889\n"
+    },
+    "primary_score": 0.5513992078625761,
+    "n_train": 22811,
+    "n_eval": 4889,
+    "train_sec": 0.03538919999846257,
+    "inference_sec": 0.005734699996537529,
+    "peak_memory_rss_gb": 0.7109031677246094,
+    "finished_utc": "2026-12-15T10:16:15.102721+00:00",
+    "resources_after": {
+      "timestamp": 1797329775.002008,
+      "cpu_percent": 25.5,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 2.0618438720703125,
+      "ram_used_gb": 5.726539611816406,
+      "process_rss_gb": 0.7109031677246094,
+      "disk_free_gb": 229.34819793701172,
+      "disk_total_gb": 475.72167587280273
+    }
+  },
+  {
+    "experiment_id": "7e6037d809a7",
+    "profile": "standard",
+    "task": "detection",
+    "aspect": "general",
+    "classifier": "logreg",
+    "class_weight": null,
+    "C": 1.0,
+    "split": "val",
+    "status": "COMPLETED",
+    "started_utc": "2026-12-15T10:52:13.046777+00:00",
+    "meta": {
+      "preprocessing": "P4",
+      "features": "hybrid_tfidf",
+      "feature_meta": {
+        "kind": "hybrid_tfidf",
+        "n_features": 110000,
+        "fit_sec": 0.0,
+        "transform_sec": 0.7391675999970175,
+        "word_features": 50000,
+        "char_features": 60000,
+        "nnz_train": 39374416
+      }
+    },
+    "resources_before": {
+      "timestamp": 1797331933.047202,
+      "cpu_percent": 38.9,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 1.2177543640136719,
+      "ram_used_gb": 6.570629119873047,
+      "process_rss_gb": 1.3365554809570312,
+      "disk_free_gb": 229.11468505859375,
+      "disk_total_gb": 475.72167587280273
+    },
+    "dataset_hash": "e4452d447de97e86",
+    "config_hash": "807d6e086b8b2561",
+    "code_version": "dfb9c5aa2c53f515",
+    "split_hash": "3b87b82abebd8698",
+    "stage": "sparse_features",
+    "metrics": {
+      "accuracy": 0.934106334841629,
+      "balanced_accuracy": 0.5329897866165609,
+      "precision_pos": 0.7857142857142857,
+      "recall_pos": 0.0673469387755102,
+      "f1_pos": 0.12406015037593984,
+      "precision_neg": 0.9349928876244665,
+      "recall_neg": 0.9986326344576116,
+      "f1_neg": 0.9657655010285042,
+      "macro_f1": 0.544912825702222,
+      "weighted_f1": 0.9074459843684709,
+      "confusion_matrix": [
+        [
+          6573,
+          9
+        ],
+        [
+          457,
+          33
+        ]
+      ],
+      "roc_auc": 0.8315005674101911
+    },
+    "primary_score": 0.12406015037593984,
+    "n_train": 32996,
+    "n_eval": 7072,
+    "train_sec": 102.65805980000005,
+    "inference_sec": 0.029860499998903833,
+    "peak_memory_rss_gb": 1.4436492919921875,
+    "finished_utc": "2026-12-15T10:53:56.157887+00:00",
+    "resources_after": {
+      "timestamp": 1797332036.0569491,
+      "cpu_percent": 26.1,
+      "ram_total_gb": 7.788383483886719,
+      "ram_available_gb": 0.8097267150878906,
+      "ram_used_gb": 6.978656768798828,
+      "process_rss_gb": 1.4436492919921875,
+      "disk_free_gb": 229.1142349243164,
+      "disk_total_gb": 475.72167587280273
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "food": {
+    "oracle_sentiment_macro_f1": 0.5089002058267232,
+    "pipeline_sentiment_macro_f1": 0.507097094091813,
+    "n_oracle": 4741,
+    "n_pipeline_eval": 4303,
+    "missed_mentions_by_stage1": 438,
+    "false_detections_stage1": 887
+  },
+  "interior": {
+    "oracle_sentiment_macro_f1": 0.38985279025660907,
+    "pipeline_sentiment_macro_f1": 0.385827191323963,
+    "n_oracle": 4852,
+    "n_pipeline_eval": 4423,
+    "missed_mentions_by_stage1": 429,
+    "false_detections_stage1": 896
+  },
+  "service": {
+    "oracle_sentiment_macro_f1": 0.5438270162223277,
+    "pipeline_sentiment_macro_f1": 0.5398704364328802,
+    "n_oracle": 4889,
+    "n_pipeline_eval": 4460,
+    "missed_mentions_by_stage1": 429,
+    "false_detections_stage1": 906
+  }
+}

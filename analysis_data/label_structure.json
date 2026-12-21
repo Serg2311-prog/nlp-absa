@@ -1,0 +1,39 @@
+{
+  "n": 47139,
+  "n_zero_by_aspect": {
+    "general": 43940,
+    "food": 13948,
+    "interior": 13948,
+    "service": 13948
+  },
+  "n_all_three_main_zero": 13948,
+  "n_some_but_not_all_main_zero": 0,
+  "detection_label_agreement": {
+    "food_vs_interior": {
+      "n_both_labeled": 45076,
+      "share_equal": 1.0
+    },
+    "food_vs_service": {
+      "n_both_labeled": 45178,
+      "share_equal": 1.0
+    },
+    "interior_vs_service": {
+      "n_both_labeled": 45874,
+      "share_equal": 1.0
+    }
+  },
+  "general_gt0_total": 3199,
+  "general_gt0_when_main_zero": 3199,
+  "general_gt0_when_main_rated": 0,
+  "general_score_when_main_zero": {
+    "0": 10749,
+    "1": 462,
+    "2": 166,
+    "3": 150,
+    "4": 257,
+    "5": 2164
+  },
+  "median_chars_main_zero": 363.0,
+  "median_chars_main_rated": 656.0,
+  "interpretation": "Нулевая оценка Food, Interior и Service ставится одновременно всем трём аспектам, а ненулевая оценка General встречается только в этих отзывах. Поэтому бинарная «детекция» по этим меткам отражает наличие в отзыве блока аспектных оценок, а не упоминание конкретного аспекта в тексте."
+}

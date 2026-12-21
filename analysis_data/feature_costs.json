@@ -1,0 +1,107 @@
+[
+  {
+    "feature": "word_tfidf",
+    "device": "CPU",
+    "build_seconds": 8.13895400002366,
+    "n_features": 50000,
+    "analyzer": null,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "char_tfidf",
+    "device": "CPU",
+    "build_seconds": 23.94492270000046,
+    "n_features": 60000,
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "hybrid_tfidf",
+    "device": "CPU",
+    "build_seconds": 33.331209799973294,
+    "n_features": 110000,
+    "analyzer": null,
+    "ngram_range": null,
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "w2v",
+    "device": "CPU",
+    "build_seconds": 106.98901710001519,
+    "n_features": 100,
+    "analyzer": null,
+    "ngram_range": null,
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "fasttext",
+    "device": "CPU",
+    "build_seconds": 225.65563459997065,
+    "n_features": 100,
+    "analyzer": null,
+    "ngram_range": null,
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "char_3_6",
+    "device": "CPU",
+    "build_seconds": 55.73830070003169,
+    "n_features": 60000,
+    "analyzer": "char",
+    "ngram_range": [
+      3,
+      6
+    ],
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "char_wb_3_6",
+    "device": "CPU",
+    "build_seconds": 30.128701100009494,
+    "n_features": 60000,
+    "analyzer": "char_wb",
+    "ngram_range": [
+      3,
+      6
+    ],
+    "note": "обучение векторизатора на train и преобразование train/val/test; без предобработки P4"
+  },
+  {
+    "feature": "rubert",
+    "device": "GPU (CUDA, float16)",
+    "build_seconds": 102.08172270050272,
+    "n_features": 768,
+    "max_length": 512,
+    "chunks": 52772,
+    "peak_vram_mb": 619.36865234375,
+    "note": "инференс замороженной модели по всем 47 139 отзывам; длинные тексты разбиты на фрагменты"
+  },
+  {
+    "feature": "sbert_ru",
+    "device": "GPU (CUDA, float16)",
+    "build_seconds": 266.615544600063,
+    "n_features": 1024,
+    "max_length": 512,
+    "chunks": 52419,
+    "peak_vram_mb": 1174.521484375,
+    "note": "инференс замороженной модели по всем 47 139 отзывам; длинные тексты разбиты на фрагменты"
+  },
+  {
+    "feature": "sbert_multilingual",
+    "device": "GPU (CUDA, float16)",
+    "build_seconds": 123.81149549991824,
+    "n_features": 768,
+    "max_length": 128,
+    "chunks": 123454,
+    "peak_vram_mb": 671.12109375,
+    "note": "инференс замороженной модели по всем 47 139 отзывам; длинные тексты разбиты на фрагменты"
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "dataset": {
+    "path": "data/raw/restaurants_reviews.jsonl",
+    "sha256": "e4452d447de97e86dbc4cb3b110f26436b6bf578cf75ce86a0dd434c8c842032",
+    "sha256_match_expected": true,
+    "dataset_hash16": "e4452d447de97e86",
+    "code_version": "dfb9c5aa2c53f515",
+    "size_bytes": 80131991
+  },
+  "general_investigation": {
+    "n": 47139,
+    "python_types": {
+      "int": 47139
+    },
+    "unique_string_values": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "n_unique_string": 6,
+    "n_dash_string": 0,
+    "n_numeric_parse_nan": 0,
+    "normalized_distribution": {
+      "0.0": 43940,
+      "1.0": 462,
+      "2.0": 166,
+      "3.0": 150,
+      "4.0": 257,
+      "5.0": 2164
+    },
+    "normalized_unique_sorted": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "has_scores_6_to_10": false,
+    "min_score": 0.0,
+    "max_score": 5.0,
+    "n_zero": 43940,
+    "n_missing_after_norm": 0,
+    "assignment_claim": "Итоговое задание: шкала 0–10 для всех аспектов, где 0=не упомянут, 1–4 негатив, 5 нейтраль, 6–10 позитив.",
+    "hf_card_summary": "HF dataset card: 47,139 reviews; fields review_id, general, food, interior, service, text; tagged with general sentiment and sentiments on food/interior/service. Card does not specify numeric scale bounds or that general is limited to 0–5.",
+    "interpretation": "В исходном JSONL для general наблюдаются только значения 0..5 (числа). Значений 6–10 нет. Это расхождение с описанием шкалы 0–10 в итоговом задании. Карточка HF не уточняет диапазон. Без внешнего подтверждения нельзя утверждать, что разметка ошибочна: возможно, для general использовалась усечённая шкала. Позитивный класс (6–10) для трёхклассовой тональности general отсутствует.",
+    "policy": {
+      "create_artificial_labels": false,
+      "change_class_boundaries": false,
+      "borrow_other_aspects": false,
+      "run_binary_detection": true,
+      "exclude_from_main_3class_comparison": true,
+      "optional_binary_sentiment_study": true
+    }
+  },
+  "schema_issues": [],
+  "labels": {
+    "unit_checks": {
+      "score0_detection0": true,
+      "score0_sentiment_none": true,
+      "dash_missing": true
+    },
+    "aspects": {
+      "general": {
+        "detection_counts": {
+          "0": 43940,
+          "1": 3199
+        },
+        "sentiment_counts": {
+          "NaN": 43940,
+          "1.0": 2164,
+          "0.0": 1035
+        },
+        "sentiment_on_not_mentioned": 0,
+        "n_sentiment_classes": 2
+      },
+      "food": {
+        "detection_counts": {
+          "1.0": 31607,
+          "0.0": 13948,
+          "NaN": 1584
+        },
+        "sentiment_counts": {
+          "2.0": 25299,
+          "NaN": 15532,
+          "0.0": 4417,
+          "1.0": 1891
+        },
+        "sentiment_on_not_mentioned": 0,
+        "n_sentiment_classes": 3
+      },
+      "interior": {
+        "detection_counts": {
+          "1.0": 32343,
+          "0.0": 13948,
+          "NaN": 848
+        },
+        "sentiment_counts": {
+          "2.0": 27217,
+          "NaN": 14796,
+          "0.0": 2877,
+          "1.0": 2249
+        },
+        "sentiment_on_not_mentioned": 0,
+        "n_sentiment_classes": 3
+      },
+      "service": {
+        "detection_counts": {
+          "1.0": 32588,
+          "0.0": 13948,
+          "NaN": 603
+        },
+        "sentiment_counts": {
+          "2.0": 24330,
+          "NaN": 14551,
+          "0.0": 6515,
+          "1.0": 1743
+        },
+        "sentiment_on_not_mentioned": 0,
+        "n_sentiment_classes": 3
+      }
+    }
+  },
+  "general_detection": {
+    "aspect": "general",
+    "task": "detection",
+    "n_class_0": 43940,
+    "n_class_1": 3199,
+    "viable": true,
+    "note": "Бинарная детекция применима."
+  },
+  "splits": {
+    "sizes": {
+      "train": 32996,
+      "val": 7072,
+      "test": 7071
+    },
+    "hash_overlap": {
+      "train_vs_val": 0,
+      "train_vs_test": 0,
+      "val_vs_test": 0
+    },
+    "reproducible_seed42": true,
+    "n_duplicate_texts_total": 2
+  },
+  "leakage": {
+    "text_column_only_feature_source": true,
+    "banned_aspect_names_in_text_column_name": true,
+    "note": "Feature builders use only preprocessed text; aspect scores never passed to vectorizers."
+  },
+  "isolation": {
+    "legacy_smoke_metrics_dir": "artifacts/metrics",
+    "legacy_smoke_metric_files": 256,
+    "standard_metrics_dir": "artifacts/runs/standard/metrics",
+    "smoke_profile_dir": "artifacts/runs/smoke/metrics",
+    "paths_disjoint": true,
+    "standard_splits_dir": "data/splits/standard",
+    "note": "STANDARD writes only under artifacts/runs/standard and data/splits/standard; SMOKE legacy artifacts are not deleted."
+  },
+  "gensim": {
+    "gensim_version": "4.4.0",
+    "numpy_version": "2.2.6",
+    "word2vec_ok": true,
+    "fasttext_ok": true
+  },
+  "sentiment_main_aspects": [
+    "food",
+    "interior",
+    "service"
+  ],
+  "sentiment_general_policy": {
+    "create_artificial_labels": false,
+    "change_class_boundaries": false,
+    "borrow_other_aspects": false,
+    "run_binary_detection": true,
+    "exclude_from_main_3class_comparison": true,
+    "optional_binary_sentiment_study": true
+  }
+}

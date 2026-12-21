@@ -1,0 +1,50 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data and generated artifacts (kept locally, not published)
+/data/
+/artifacts/
+/cache/
+/models/
+/notebooks/
+/reports/
+.cache/
+
+# Model weights, embeddings, binary arrays
+*.npy
+*.npz
+*.parquet
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+
+# Notebook copies and temporary files
+*_verified.ipynb
+*_failed.ipynb
+*.bak
+*.bak.*
+*.tmp
+*.part
+*.log
+*.zip
+~$*
+
+# IDE, assistant and local configuration
+.vscode/
+.idea/
+.claude/
+.env
+.env.*
+Thumbs.db
+.DS_Store

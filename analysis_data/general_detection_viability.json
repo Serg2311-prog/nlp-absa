@@ -1,0 +1,8 @@
+{
+  "aspect": "general",
+  "task": "detection",
+  "n_class_0": 43940,
+  "n_class_1": 3199,
+  "viable": true,
+  "note": "Бинарная детекция применима."
+}
